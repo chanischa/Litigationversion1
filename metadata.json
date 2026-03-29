@@ -1,0 +1,7 @@
+{
+  "name": "แพลตฟอร์มเพื่อพัฒนาศักยภาพผู้พิพากษาสมทบ",
+  "description": "A comprehensive platform for Associate Judges across Intellectual Property, Labour, and Juvenile courts to manage duties, training, and knowledge sharing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
